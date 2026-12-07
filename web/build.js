@@ -1,11 +1,12 @@
-// Builds web/index.html from state/seen.json. Run: node web/build.js [YYYY-MM-DD start] [days=14]
+// Builds web/index.html from state/seen.json. Run: node web/build.js [YYYY-MM-DD start] [days=21]
+// The page itself opens on the viewer's current day (past days are hidden client-side).
 // Also writes missing `score` / `description` fields back into the ledger (existing values are never overwritten).
 const fs = require("fs"), path = require("path");
 const root = path.join(__dirname, "..");
 const ledgerPath = path.join(root, "state", "seen.json");
 const ledger = JSON.parse(fs.readFileSync(ledgerPath, "utf8"));
 const start = process.argv[2] || ledger.lastRun;
-const days = +(process.argv[3] || 14);
+const days = +(process.argv[3] || 21);
 const end = new Date(new Date(start + "T12:00:00").getTime() + (days - 1) * 864e5).toISOString().slice(0, 10);
 
 
@@ -161,7 +162,11 @@ footer{max-width:1000px;margin:40px auto 24px;padding:16px 20px 0;border-top:1px
 <footer><h2>Sources scraped</h2><p>${sourcesHtml}</p><p>Static snapshot of the event ledger, last run ${ledger.lastRun}.</p></footer>
 <script>
 const EVENTS=${JSON.stringify(rows).replace(/</g, "\\u003c")};
-const days=[...new Set(EVENTS.map(e=>e.date))];
+// start on the viewer's current day: drop past days, always show a tab for today if it's within range
+const today=new Date().toLocaleDateString("sv-SE");
+const all=[...new Set(EVENTS.map(e=>e.date))].sort();
+let days=all.filter(d=>d>=today);
+if(!days.length)days=all;else if(all[0]<=today&&days[0]!==today)days.unshift(today);
 const dn=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],mn=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 const strip=document.getElementById("strip"),list=document.getElementById("list");
 let cur=null;

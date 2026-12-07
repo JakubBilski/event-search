@@ -59,3 +59,4 @@ Taste guide (user's own numbers, approx):
 - Max events per report: 20, ranked by fit
 
 ## Learned
+- 2026-12-07: Watch Docs-style human-rights/political documentaries: keep the current amount (no more, no fewer); score them as now (~7–8).

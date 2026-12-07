@@ -1,0 +1,373 @@
+# Run 2026-12-07 raw rows: date|time|title|venue|url|price|description
+2026-12-09|20:00|Patryk Zakrocki / duety i tria|BARdzo bardzo|https://www.bardzobardzo.pl/event/patryk-zakrocki-duety-i-tria/||Improviser Patryk Zakrocki in duo and trio sets.
+2026-12-10|20:00|Neo Club / Electro Jazz Latin|BARdzo bardzo|https://www.bardzobardzo.pl/event/neo-club-electro-jazz-latin/||Electro-jazz and Latin concert.
+2026-12-11|21:00|Vinylove Piątki / Burn Reynolds|BARdzo bardzo|https://www.bardzobardzo.pl/event/vinylove-piatki-burn-reynolds-free-entry/|free|Vinyl DJ night.
+2026-12-12|19:30|Zbigniew / No Angry songs|BARdzo bardzo|https://www.bardzobardzo.pl/event/zbigniew-chojnacki-no-angry-songs/||Concert.
+2026-12-12|22:00|[Christmas Edition] This Is Dancehall w/ Splendid, Slavic Bacchanal, Sensithief, Julia Kowalska|BARdzo bardzo|https://www.bardzobardzo.pl/event/christmas-edition-this-is-dancehall-w-splendid-slavic-bacchanal-sensithief-julia-kowalska/||Dancehall party, Christmas edition.
+2026-12-17|20:30|Chelsea Alphy / R&B and Soul night|BARdzo bardzo|https://www.bardzobardzo.pl/event/chelsea-alphy-rb-and-soul-night-5/||R&B and soul night.
+2026-12-19|20:00|Polska Opowieść Wigilijna – czyli duchy, dramy i pierogi|BARdzo bardzo|https://www.bardzobardzo.pl/event/polska-opowiesc-wigilijna-czyli-duchy-dramy-i-pierogi/||Christmas-themed improv comedy show.
+2026-12-19|22:00|Rap Video x JWP/BC release party|BARdzo bardzo|https://www.bardzobardzo.pl/event/rap-video-x-jwp-bc-release-party/||Rap release party.
+2026-12-23|20:00|Kroniki Hip-hopu cz. 2: New-School|BARdzo bardzo|https://www.bardzobardzo.pl/event/kroniki-hip-hopu-cz-2-new-school/||Hip-hop party and jam, new-school.
+2026-12-26|20:30|Wigilia Jazzowa / koncert świąteczny|BARdzo bardzo|https://www.bardzobardzo.pl/event/wigilia-jazzowa-koncert-swiateczny/||Christmas jazz concert.
+2026-12-31|21:00|Sylwester w BARdzo bardzo|BARdzo bardzo|https://www.bardzobardzo.pl/event/sylwester-w-bardzo-bardzo/||New Year's Eve party.
+2027-01-01|21:00|Gastrosylwester|BARdzo bardzo|https://www.bardzobardzo.pl/event/gastrosylwester/||New Year's Day party for gastro workers.
+2027-01-02|20:00|Luis Nubiola Trio|BARdzo bardzo|https://www.bardzobardzo.pl/event/luis-nubiola-trio-koncert/||Jazz trio concert.
+2027-01-05|20:00|Winter Fusion Experiment|BARdzo bardzo|https://www.bardzobardzo.pl/event/winter-fusion-experiment/||Fusion concert.
+2027-01-09|20:00|Bałkański Sylwester / Bum Bum Orkestar & afterparty|BARdzo bardzo|https://www.bardzobardzo.pl/event/balkanski-sylwester-bum-bum-orkestar-afterparty/||Balkan brass party.
+2027-01-20||Czesław Mozil / Miłosz Wośko / SONOS / Herbert kameralnie|BARdzo bardzo|https://www.bardzobardzo.pl/event/czeslaw-mozil-milosz-wosko-sonos-herbert-kameralnie-w-warszawie-dwa-koncerty/||Herbert poetry songs, chamber concert (two shows).
+2027-01-24|20:00|Fado „Amor e Saudade”|BARdzo bardzo|https://www.bardzobardzo.pl/event/fado-amor-e-saudade-koncert/||Fado concert.
+2026-12-12|12:00|Targi Małych Wydawców – wydanie świąteczne|Pardon, To Tu|https://pardontotu.pl/wydarzenia/targi-malych-wydawcow-w-pardon-to-tu-wydanie-swiateczne/|free|Christmas fair of small labels/publishers.
+2026-12-13|20:30|Raphael Rogiński plays John Coltrane & Langston Hughes, guest Natalia Przybysz|Pardon, To Tu|https://pardontotu.pl/wydarzenia/raphael-roginski-plays-john-coltrane-langston-hughes-special-guest-natalia-przybysz/||Sold out.
+2026-12-15|20:30|Fire! Orchestra (night 1 of 2)|Pardon, To Tu|https://pardontotu.pl/wydarzenia/2-nights-with-the-fire-orchestra/||Free-jazz big band.
+2026-12-16|20:30|Fire! Orchestra (night 2 of 2)|Pardon, To Tu|https://pardontotu.pl/wydarzenia/2-nights-with-the-fire-orchestra/||Free-jazz big band.
+2027-01-20|20:30|Arashi (Akira Sakata / Johan Berthling / Paal Nilssen-Love)|Pardon, To Tu|https://pardontotu.pl/wydarzenia/arashi-akira-sakata-johan-berthling-paal-nilssen-love/||Free-jazz trio, Akira Sakata on sax.
+2027-01-28|20:30|Møster!|Pardon, To Tu|https://pardontotu.pl/wydarzenia/moster/||Kjetil Møster's jazz-rock-psych band.
+2026-12-08|19:00|Soulseek Music Club – przedpremierowy odsłuch płyty Jassmine Records|Jassmine|https://jassmine.com/concert/soulseek-music-club-przedpremierowy-odsluch-plyty-jassmine-records/||Pre-release album listening session.
+2026-12-12|19:00|Nubiyan Twist|Jassmine|https://jassmine.com/concert/nubiyan-twist-2/||Sold out.
+2026-12-13|19:00|Jazz po polsku: Rafał Sarnecki Quintet|Jassmine|https://jassmine.com/concert/jazz-po-polsku-rafal-sarnecki-quintet/||Jazz quintet.
+2026-12-19|18:30|Emma Smith (18:30)|Jassmine|https://jassmine.com/concert/emma-smith-2/||Sold out.
+2026-12-19|21:30|Emma Smith (21:30)|Jassmine|https://jassmine.com/concert/emma-smith-3/||Sold out.
+2026-12-20|19:00|Jazz po polsku: Ninja Episkopat|Jassmine|https://jassmine.com/concert/jazz-po-polsku-ninja-episkopat/||Polish jazz.
+2026-12-21|19:00|Leszek Możdżer & Kuba Więcek: Kolędy polskie|Jassmine|https://jassmine.com/concert/leszek-mozdzer-kuba-wiecek-koledy-polskie/||Piano + sax duo, Polish carols in jazz.
+2026-12-22|19:00|Leszek Możdżer & Kuba Więcek: Kolędy amerykańskie|Jassmine|https://jassmine.com/concert/leszek-mozdzer-kuba-wiecek-koledy-amerykanskie/||Piano + sax duo, American Christmas songs.
+2026-12-28|19:00|Grzegorz Turnau|Jassmine|https://jassmine.com/concert/grzegorz-turnau-9/||Singer-songwriter (sold out).
+2026-12-29|19:00|Grzegorz Turnau|Jassmine|https://jassmine.com/concert/grzegorz-turnau-10/||Singer-songwriter (sold out).
+2026-12-31|20:00|Sylwester: Kuba Więcek & Jose Torres|Jassmine|https://jassmine.com/concert/sylwester-kuba-wiecek-jose-torres/||New Year's Eve jazz concert.
+2027-01-14|19:00|Kassa Overall|Jassmine|https://jassmine.com/concert/kassa-overall-2/||US jazz drummer/rapper.
+2027-01-15|19:00|Émile Parisien FLOATING|Jassmine|https://jassmine.com/concert/emile-parisien-floating/||French jazz saxophonist.
+2027-01-16|19:00|Marcin Wasilewski Trio feat. Tomasz Dąbrowski|Jassmine|https://jassmine.com/concert/marcin-wasilewski-trio-feat-tomasz-dabrowski/||ECM piano trio + trumpet.
+2027-01-17|19:00|Jazz po polsku: Unleashed Cooperation|Jassmine|https://jassmine.com/concert/jazz-po-polsku-unleashed-cooperation/||Polish jazz.
+2027-01-21|19:00|Kahil El'Zabar's EHE Tribute to Don Cherry|Jassmine|https://jassmine.com/concert/kahil-elzabar-tribute-to-don-cherry/||Chicago spiritual jazz, Don Cherry tribute.
+2027-01-22|19:00|Urodziny Michała Urbaniaka|Jassmine|https://jassmine.com/concert/urodziny-michala-urbaniaka-2/||Michał Urbaniak birthday concert.
+2027-01-24|19:00|Jazz po polsku: New Bone|Jassmine|https://jassmine.com/concert/jazz-po-polsku-new-bone/||Polish jazz.
+2027-01-28|19:00|Jerzy Małek International Quartet|Jassmine|https://jassmine.com/concert/jerzy-malek-international-quartet/||Jazz quartet.
+2027-01-29|19:00|Pianohooligan's TECHNĒ Trio|Jassmine|https://jassmine.com/concert/piotr-orzechowski-techne-trio/||Piotr Orzechowski piano trio.
+2027-01-30|19:00|Knats|Jassmine|https://jassmine.com/concert/knats/||UK jazz duo.
+2027-01-31|19:00|Jazz po polsku: Hér|Jassmine|https://jassmine.com/concert/jazz-po-polsku-her/||Polish jazz.
+2026-12-10|18:00|Smolna Tribe: Phao Sanato & friends|Smolna 38|https://smolna38.org/events/smolna-tribe-phao-sanato-friends||Live set, Smolna Tribe series.
+2026-12-10|19:00|SMLИ Thursday: Em Ill, Helen, Fogler|Smolna 38|https://smolna38.org/events/smlи-thursday-em-ill-helen-fogler|free|Basement free-entry night.
+2026-12-11|22:00|Smolna: Dubyshkin, Rikhter|Smolna 38|https://smolna38.org/events/smolna-dubyshkin-rikhter||Club night.
+2026-12-12|22:00|Smolna x Eternia 3 b-day: Mezer the Architect|Smolna 38|https://smolna38.org/events/smolna-joyhauser||Club night.
+2026-12-17|18:00|Smolna Tribe: Essex live|Smolna 38|https://smolna38.org/events/smolna-tribe-essex-live||Live set.
+2026-12-17|19:00|SMLИ Thursday: Nightfall, Violent, Szadow|Smolna 38|https://smolna38.org/events/smlи-thursday-nightfall-violent-szadow|free|Basement free-entry night.
+2026-12-18|22:00|Smolna: In Verruf|Smolna 38|https://smolna38.org/events/smolna-uberkikz||Techno club night.
+2026-12-19|22:00|Smolna x Schissma: JAAX|Smolna 38|https://smolna38.org/events/smolna-tba||Club night.
+2026-12-24|22:00|Pasterka na Smolnej: Vitcat|Smolna 38|https://smolna38.org/events/wigilia-na-smolnej||Christmas Eve club night.
+2026-12-25|22:00|Smolna x Razjeb|Smolna 38|https://smolna38.org/events/smolna-christmas-day-i||Club night.
+2026-12-26|22:00|Smolna: Theviacya invites|Smolna 38|https://smolna38.org/events/smolna-christmas-day-ii||Club night.
+2026-12-31|22:00|NYE Non Stop: day 1|Smolna 38|https://smolna38.org/events/nye-non-stop-day-1||New Year's Eve club marathon, day 1 of 5.
+2027-01-01|22:00|NYE Non Stop: day 2|Smolna 38|https://smolna38.org/events/nye-non-stop-day-2||Club marathon day 2.
+2027-01-02|22:00|NYE Non Stop: day 3|Smolna 38|https://smolna38.org/events/nye-non-stop-day-3||Club marathon day 3.
+2027-01-03|22:00|NYE Non Stop: day 4|Smolna 38|https://smolna38.org/events/nye-non-stop-day-4||Club marathon day 4.
+2027-01-04|22:00|NYE Non Stop: day 5|Smolna 38|https://smolna38.org/events/nye-non-stop-day-5||Club marathon day 5.
+2026-12-07|19:00|Co się wydarzyło w Madison County|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/co-sie-wydarzylo-w-madison-county/||Guest Broadway-style musical.
+2026-12-08|20:30|Co się wydarzyło w Madison County|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/co-sie-wydarzylo-w-madison-county/||Guest Broadway-style musical.
+2026-12-09|19:00|Co się wydarzyło w Madison County|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/co-sie-wydarzylo-w-madison-county/||Guest Broadway-style musical.
+2026-12-08|18:30|Warsztaty dla początkujących z Warszawskim Klubem Go|Teatr Studio|https://teatrstudio.pl/pl/edukacja/warsztaty-dla-poczatkujacych-z-warszawskim-klubem-go/|free|Beginner Go workshop.
+2026-12-14|18:30|Warsztaty dla początkujących z Warszawskim Klubem Go|Teatr Studio|https://teatrstudio.pl/pl/edukacja/warsztaty-dla-poczatkujacych-z-warszawskim-klubem-go/|free|Beginner Go workshop.
+2026-12-10|19:00|Artifica|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/artifica/||Dance performance, B'CAUSE Dance Company.
+2026-12-11|18:00|Teatr awangardowy w pracy z młodzieżą 15+|Teatr Studio|https://teatrstudio.pl/pl/edukacja/teatr-awangardowy-w-pracy-z-mlodzieza-15-spotkanie-dla-nauczycieli-i-nauczycielek/|free|Meeting for teachers.
+2026-12-11|19:00|U mnie wszystko w porządku|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/u-mnie-wszystko-w-porzadku/||Play (sold out).
+2026-12-13|19:00|U mnie wszystko w porządku|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/u-mnie-wszystko-w-porzadku/||Play.
+2026-12-12|12:30|Dekonstrukcja pudełka. Pokaz warsztatowy|Teatr Studio|https://teatrstudio.pl/pl/edukacja/dekonstrukcja-pudelka-2/||Workshop showing, social education project.
+2026-12-12|19:00|2049: Witaj, Abdo|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/2049_witaj_abdo/||Play.
+2026-12-13|17:00|2049: Witaj, Abdo|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/2049_witaj_abdo/||Play.
+2026-12-15|18:00|Magazyn „Pismo” w Studio #45|Teatr Studio|https://teatrstudio.pl/pl/aktualnosci/magazyn-pismo-w-studio-45/||Debate around issue #45 of Pismo magazine.
+2026-12-16|19:00|Scenografia głosów|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/scenografia-glosow/||Play.
+2026-12-17|19:00|Scenografia głosów|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/scenografia-glosow/||Play.
+2026-12-18|19:00|Sukcesja|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/sukcesja/||Play.
+2026-12-19|19:00|Sukcesja|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/sukcesja/||Play.
+2026-12-20|19:30|Sukcesja|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/sukcesja/||Play.
+2026-12-19|17:00|Stara kobieta wysiaduje|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/stara-kobieta-wysiaduje/||Play (Różewicz).
+2026-12-27|17:00|Stara kobieta wysiaduje|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/stara-kobieta-wysiaduje/||Play (Różewicz).
+2026-12-27|19:00|Magiczna rana|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/magiczna-rana/||Play.
+2026-12-29|19:00|Mała empiria|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/mala-empiria/||Play.
+2026-12-30|19:00|Mała empiria|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/mala-empiria/||Play.
+2026-12-31|19:00|Magiczna rana|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/magiczna-rana/||Play, New Year's Eve.
+2027-01-02|19:00|Magiczna rana|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/magiczna-rana/||Play.
+2027-01-03|16:30|Mała empiria|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/mala-empiria/||Play.
+2027-01-03|19:00|Magiczna rana|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/magiczna-rana/||Play.
+2027-01-08|19:00|Sukcesja|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/sukcesja/||Play.
+2027-01-09|16:30|Byk|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/byk/||Play.
+2027-01-09|19:00|Sukcesja|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/sukcesja/||Play.
+2027-01-10|16:00|Sukcesja|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/sukcesja/||Play.
+2027-01-10|19:00|Byk|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/byk/||Play.
+2027-01-15|19:00|AlphaGo_Lee. Teoria Poświęcenia|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/alphago_lee_teoria-poswiecenia/||Play.
+2027-01-16|19:00|AlphaGo_Lee. Teoria Poświęcenia|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/alphago_lee_teoria-poswiecenia/||Play.
+2027-01-17|16:00|AlphaGo_Lee. Teoria Poświęcenia|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/alphago_lee_teoria-poswiecenia/||Play.
+2027-01-16|16:30|Nieśmiała Dżokejka|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/niesmiala-dzokejka/||Play.
+2027-01-17|19:00|Nieśmiała Dżokejka|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/niesmiala-dzokejka/||Play.
+2027-01-22|19:00|Koniec z Eddym|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/koniec-z-eddym/||Play (Édouard Louis).
+2027-01-24|19:00|Koniec z Eddym|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/koniec-z-eddym/||Play (Édouard Louis).
+2027-01-23|18:30|The Met Live in HD: La Fanciulla del West|Teatr Studio|https://teatrstudio.pl/pl/aktualnosci/the-met-live-in-hd-2026-27-bilety-i-karnety/||Puccini opera, Met cinema broadcast.
+2027-01-24|16:30|U mnie wszystko w porządku|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/u-mnie-wszystko-w-porzadku/||Play.
+2027-01-29|19:00|Stara kobieta wysiaduje|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/stara-kobieta-wysiaduje/||Play.
+2027-01-30|17:00|Stara kobieta wysiaduje|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/stara-kobieta-wysiaduje/||Play.
+2027-01-30|19:00|Bowie w Warszawie|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/bowie-w-warszawie/||Play.
+2027-01-31|16:00|Bowie w Warszawie|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/bowie-w-warszawie/||Play.
+2027-01-31|19:30|Bowie w Warszawie|Teatr Studio|https://teatrstudio.pl/pl/teatr/wydarzenia/bowie-w-warszawie/||Play.
+2026-12-08|19:00|Salome|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/salome/termin/2026-12-08_19-00/||Richard Strauss opera.
+2026-12-11|19:00|Salome|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/salome/termin/2026-12-11_19-00/||Richard Strauss opera.
+2026-12-13|18:00|Salome|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/salome/termin/2026-12-13_18-00/||Richard Strauss opera.
+2026-12-09|19:00|Coppélia|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/coppelia/termin/2026-12-09_19-00/||Delibes ballet (Legris).
+2026-12-12|19:00|Coppélia|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/coppelia/termin/2026-12-12_19-00/||Delibes ballet (Legris).
+2026-12-15|19:00|Coppélia|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/coppelia/termin/2026-12-15_19-00/||Delibes ballet (Legris).
+2026-12-16|12:00|Coppélia|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/coppelia/termin/2026-12-16_12-00/||Delibes ballet (Legris), matinee.
+2026-12-16|19:00|Coppélia|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/coppelia/termin/2026-12-16_19-00/||Delibes ballet (Legris).
+2026-12-17|19:00|Coppélia|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/coppelia/termin/2026-12-17_19-00/||Delibes ballet (Legris).
+2026-12-19|19:00|Coppélia|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/coppelia/termin/2026-12-19_19-00/||Delibes ballet (Legris).
+2026-12-22|12:00|Coppélia|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/coppelia/termin/2026-12-22_12-00/||Delibes ballet, matinee.
+2026-12-22|19:00|Coppélia|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/coppelia/termin/2026-12-22_19-00/||Delibes ballet (Legris).
+2026-12-23|19:00|Coppélia|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/coppelia/termin/2026-12-23_19-00/||Delibes ballet (Legris).
+2026-12-10|19:00|Falstaff|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/falstaff/termin/2026-12-10_19-00/||Verdi opera.
+2026-12-18|19:00|Falstaff|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/falstaff/termin/2026-12-18_19-00/||Verdi opera.
+2026-12-20|18:00|Falstaff|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/falstaff/termin/2026-12-20_18-00/||Verdi opera.
+2026-12-27|18:00|Falstaff|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/falstaff/termin/2026-12-27_18-00/||Verdi opera.
+2026-12-12|12:00|Mała Akademia Teatru|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/mala-akademia-teatru/termin/2026-12-12_12-00/||Backstage workshop for children 9-12.
+2026-12-12|12:00|Święta na opak|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/swieta-na-opak/termin/2026-12-12_12-00/||Children's choir Christmas show.
+2026-12-12|14:00|Święta na opak|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/swieta-na-opak/termin/2026-12-12_14-00/||Children's choir Christmas show.
+2026-12-13|12:00|Święta na opak|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/swieta-na-opak/termin/2026-12-13_12-00/||Children's choir Christmas show.
+2026-12-17|11:00|Kurtyna wspomnień|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/kurtyna-wspomnien/termin/2026-12-17_11-00/||Theatre history meeting for seniors.
+2026-12-31|20:00|Last Night of the Proms in Warsaw|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/gala-sylwestrowa/termin/2026-12-31_20-00/||New Year's Eve symphonic gala.
+2027-01-02|19:00|Tosca|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/tosca/termin/2027-01-02_19-00/||Puccini opera.
+2027-01-08|19:00|Tosca|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/tosca/termin/2027-01-08_19-00/||Puccini opera.
+2027-01-10|18:00|Tosca|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/tosca/termin/2027-01-10_18-00/||Puccini opera.
+2027-01-16|19:00|Tosca|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/tosca/termin/2027-01-16_19-00/||Puccini opera.
+2027-01-03|18:00|Koncert noworoczny|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/koncert-noworoczny/termin/2027-01-03_18-00/||New Year symphonic concert.
+2027-01-09|16:00|Rodzinne zabawy w Wielkim|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/rodzinne-zabawy-w-wielkim/termin/2027-01-09_16-00/||Family music workshop.
+2027-01-10|16:00|Wielki dla małych|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/wielki-dla-malych/termin/2027-01-10_16-00/||Family concert for children.
+2027-01-13|18:00|Uszyte na miarę historii|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/uszyte-na-miare-historii/termin/2027-01-13_18-00/||Monthly costume-history meeting.
+2027-01-16|12:00|Dotknąć teatru|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/dotknac-teatru/termin/2027-01-16_12-00/||Theatre talk for visually impaired audiences.
+2027-01-17|12:00|Juvenalia 5|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/juvenalia-5/termin/2027-01-17_12-00/||Polish National Ballet Junior.
+2027-01-19|19:00|Juvenalia 5|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/juvenalia-5/termin/2027-01-19_19-00/||Polish National Ballet Junior.
+2027-01-20|18:00|Juvenalia 5|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/juvenalia-5/termin/2027-01-20_18-00/||Polish National Ballet Junior.
+2027-01-21|18:00|Juvenalia 5|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/juvenalia-5/termin/2027-01-21_18-00/||Polish National Ballet Junior.
+2027-01-24|12:00|Juvenalia 5|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/juvenalia-5/termin/2027-01-24_12-00/||Polish National Ballet Junior.
+2027-01-17|18:00|Katia Kabanowa (premiere)|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/katia-kabanowa/termin/2027-01-17_18-00/||Janáček opera, new production premiere; book early.
+2027-01-20|19:00|Katia Kabanowa|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/katia-kabanowa/termin/2027-01-20_19-00/||Janáček opera.
+2027-01-24|18:00|Katia Kabanowa|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/katia-kabanowa/termin/2027-01-24_18-00/||Janáček opera.
+2027-01-27|19:00|Katia Kabanowa|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/katia-kabanowa/termin/2027-01-27_19-00/||Janáček opera.
+2027-01-30|19:00|Katia Kabanowa|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/katia-kabanowa/termin/2027-01-30_19-00/||Janáček opera.
+2027-01-21|19:00|Rigoletto|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/rigoletto/termin/2027-01-21_19-00/||Verdi opera.
+2027-01-23|19:00|Rigoletto|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/rigoletto/termin/2027-01-23_19-00/||Verdi opera.
+2027-01-26|19:00|Rigoletto|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/rigoletto/termin/2027-01-26_19-00/||Verdi opera (50% tickets).
+2027-01-28|19:00|Rigoletto|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/rigoletto/termin/2027-01-28_19-00/||Verdi opera.
+2027-01-31|18:00|Rigoletto|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/rigoletto/termin/2027-01-31_18-00/||Verdi opera.
+2027-01-29|19:00|Johannes Brahms / Edward Elgar|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/johannes-brahms-edward-elgar/termin/2027-01-29_19-00/||Symphonic concert.
+2027-01-30|12:00|Kopciuszek|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/kopciuszek/termin/2027-01-30_12-00/||Children's ballet.
+2027-01-30|15:00|Kopciuszek|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/kopciuszek/termin/2027-01-30_15-00/||Children's ballet.
+2027-01-31|12:00|Kopciuszek|Teatr Wielki – Opera Narodowa|https://teatrwielki.pl/kalendarium/2026-2027/kopciuszek/termin/2027-01-31_12-00/||Children's ballet.
+2026-12-08|19:00|Koncerty Organowe / Jarosław Tarnawski|Nowa Miodowa|https://nowamiodowa.pl/pl/wydarzenie/koncerty-organowe-jaroslaw-tarnawski||Organ recital (no seats left).
+2026-12-11|17:00|„Muzyczna Jesień 2026” / Koncert Laureatów Konkursu CEA|Nowa Miodowa|https://nowamiodowa.pl/pl/wydarzenie/muzyczna-jesien-2026-koncert-laureatow-konkursu-cea||Competition laureates' concert.
+2026-12-13|19:00|O Di Betlemme / Recital Olgi Pasiecznik|Nowa Miodowa|https://nowamiodowa.pl/pl/wydarzenie/o-di-betlemme-recital-olgi-pasiecznik||Soprano Olga Pasiecznik recital (sold out).
+2027-01-12|19:00|Koncerty Organowe / Jarosław Wróblewski|Nowa Miodowa|https://nowamiodowa.pl/pl/wydarzenie/koncerty-organowe-jaroslaw-wroblewski-12-01-27||Organ recital.
+2027-01-16|19:00|Atom String Quartet / Kolędy|Nowa Miodowa|https://nowamiodowa.pl/pl/wydarzenie/atom-string-quartet-koledy||Jazz string quartet plays carols.
+2027-01-22|19:00|Nowa Miodowa. Sinfonia Iuventus|Nowa Miodowa|https://nowamiodowa.pl/pl/wydarzenie/nowa-miodowa-sinfonia-iuventus-22-01-27||Orchestra concert.
+2027-01-29|19:00|Nowa Miodowa. Sinfonia Iuventus|Nowa Miodowa|https://nowamiodowa.pl/pl/wydarzenie/nowa-miodowa-sinfonia-iuventus-29-01-2027||Orchestra concert.
+2026-12-08|17:00|Majdanek – cmentarzysko Europy. Ostatni etap|Kino Iluzjon|https://www.iluzjon.fn.org.pl/repertuar/info/816/akademia-polskiego-filmu.html||Polish documentaries + lecture by Katarzyna Wajda (Akademia Polskiego Filmu).
+2026-12-09|18:00|Gdy przychodzi kot|Kino Iluzjon|https://www.iluzjon.fn.org.pl/filmy/info/3039/gdy-przychodzi-kot.html?rep=888||Czechoslovak 1963 classic, restored, with lecture.
+2026-12-10|19:00|Priscilla, królowa pustyni|Kino Iluzjon|https://www.iluzjon.fn.org.pl/filmy/info/1627/priscilla-krolowa-pustyni.html?rep=821||1994 queer cult classic on 35 mm, lecture + discussion (film club).
+2026-12-11|18:00|Skłamałam|Kino Iluzjon|https://www.iluzjon.fn.org.pl/filmy/info/1264/sklamalam.html?rep=817||Polish 1937 film + lecture.
+2026-12-15|17:00|Kierunek – Nowa Huta / Przygoda na Mariensztacie|Kino Iluzjon|https://www.iluzjon.fn.org.pl/repertuar/info/818/akademia-polskiego-filmu.html||Socrealist films + lecture by Piotr Śmiałowski.
+2026-12-16|19:00|Janusz Zaorski w Iluzjonie: Uciec jak najbliżej|Kino Iluzjon|https://www.iluzjon.fn.org.pl/repertuar/info/945/janusz-zaorski-w-iluzjonie-spotkanie-pokaz-filmu.html||Screening + meeting with director Janusz Zaorski.
+2026-12-17|11:00|Fanny i Aleksander|Kino Iluzjon|https://www.iluzjon.fn.org.pl/filmy/info/219/fanny-i-aleksander.html?rep=819||Bergman on 35 mm, seniors' club screening.
+2026-12-17|19:00|Krugerandy (Tęczowy DKF)|Kino Iluzjon|https://www.iluzjon.fn.org.pl/filmy/info/8003/krugerandy.html?rep=833||Queer film club: 1999 Polish film, talk with Krzysztof Tomasik and Daniel Oklesiński.
+2026-12-18|20:00|Cud w Morgan's Creek|Kino Iluzjon|https://www.iluzjon.fn.org.pl/filmy/info/8004/cud-w-morgan-s-creek.html?rep=840||1944 Preston Sturges screwball + lecture.
+2026-12-13|12:30|Misiowe Poranki: Boże Narodzenie tuż, tuż!|Kino Iluzjon|https://www.iluzjon.fn.org.pl/repertuar/info/741/misiowe-poranki-boze-narodzenie-tuz-tuz-koledowanie-tradycje-i-tworcze-zabawy.html||Children's morning.
+2026-12-20|12:30|Misiowe Poranki: W krainie Dziadka do orzechów|Kino Iluzjon|https://www.iluzjon.fn.org.pl/repertuar/info/742/misiowe-poranki-w-krainie-dziadka-do-orzechow-spektakl-marionetkowy-opery-w-kufrze.html||Children's puppet show.
+2026-12-12|18:00|Powiększenie (Blow-Up)|Kino Iluzjon|https://www.iluzjon.fn.org.pl/repertuar.html||Antonioni classic, repertory screening.
+2026-12-13|14:00|Winda na szafot|Kino Iluzjon|https://www.iluzjon.fn.org.pl/repertuar.html||Louis Malle 1958 with Miles Davis score.
+2026-12-21|20:00|Proces|Kino Iluzjon|https://www.iluzjon.fn.org.pl/repertuar.html||Repertory screening.
+2026-12-07|18:00|Naza (Watch Docs)|Kino Muranów|https://kinomuranow.pl/film/naza-watch-docs||Watch Docs documentary (no tickets left).
+2026-12-11|18:15|Naza (Watch Docs)|Kino Muranów|https://kinomuranow.pl/film/naza-watch-docs||Watch Docs documentary.
+2026-12-07|18:15|Niepełny dzień z historii Gruzji 10.06.93 r.|Kino Muranów|https://kinomuranow.pl/film/niepelny-dzien-z-historii-gruzji-100693-r||Watch Docs documentary.
+2026-12-07|20:30|Głos z Księżyca|Kino Muranów|https://kinomuranow.pl/film/glos-z-ksiezyca||Fellini's last film (1990), retrospective.
+2026-12-08|16:00|Spragnieni miłości|Kino Muranów|https://kinomuranow.pl/film/spragnieni-milosci||Wong Kar Wai retrospective: In the Mood for Love.
+2026-12-08|22:30|Upadłe anioły|Kino Muranów|https://kinomuranow.pl/film/upadle-anioly-0||Wong Kar Wai: Fallen Angels.
+2026-12-08|22:30|Chungking Express|Kino Muranów|https://kinomuranow.pl/film/chungking-express||Wong Kar Wai retrospective.
+2026-12-08|18:00|Jesteśmy owocami lasu|Kino Muranów|https://kinomuranow.pl/film/jestesmy-owocami-lasu||Watch Docs documentary.
+2026-12-13|18:00|Jesteśmy owocami lasu|Kino Muranów|https://kinomuranow.pl/film/jestesmy-owocami-lasu||Watch Docs documentary.
+2026-12-08|20:00|Ważniejsza od królów|Kino Muranów|https://kinomuranow.pl/film/wazniejsza-od-krolow||Watch Docs documentary.
+2026-12-09|18:00|Watch Shorts 2|Kino Muranów|https://kinomuranow.pl/film/watch-shorts-2-zestaw-0||Watch Docs documentary shorts.
+2026-12-09|18:15|Na tropie Żelaznej Damy. Nieoficjalna biografia Margaret Thatcher|Kino Muranów|https://kinomuranow.pl/film/na-tropie-zelaznej-damy-nieoficjalna-biografia-margaret-thatcher||Watch Docs documentary.
+2026-12-09|20:00|Opowieści z Bucks Harbor|Kino Muranów|https://kinomuranow.pl/film/opowiesci-z-bucks-harbor||Watch Docs documentary.
+2026-12-09|22:35|Crash|Kino Muranów|https://kinomuranow.pl/film/crash||Cronenberg's Crash, Timeless Autumn.
+2026-12-10|18:00|Nie palcie komitetów|Kino Muranów|https://kinomuranow.pl/film/nie-palcie-komitetow||Watch Docs documentary.
+2026-12-11|18:00|Bałtyk UXO|Kino Muranów|https://kinomuranow.pl/film/baltyk-uxo||Watch Docs documentary on Baltic munitions dumps.
+2026-12-11|20:00|Adwokat terroru|Kino Muranów|https://kinomuranow.pl/film/adwokat-terroru||Watch Docs: Barbet Schroeder's Terror's Advocate.
+2026-12-11|20:15|Exotic (pokaz przedpremierowy)|Kino Muranów|https://kinomuranow.pl/film/exotic||Preview screening.
+2026-12-12|16:00|Kult + wstęp Jacka Sobczyńskiego|Kino Muranów|https://kinomuranow.pl/film/kult-wstep-jacka-sobczynskiego||Screening with intro by critic Jacek Sobczyński.
+2026-12-12|16:30|René|Kino Muranów|https://kinomuranow.pl/film/rene||Watch Docs documentary.
+2026-12-12|18:00|Żar|Kino Muranów|https://kinomuranow.pl/film/zar||Watch Docs documentary.
+2026-12-12|19:00|Spadkobiercy|Kino Muranów|https://kinomuranow.pl/film/spadkobiercy||Watch Docs documentary.
+2026-12-13|16:00|Drabina Jakubowa|Kino Muranów|https://kinomuranow.pl/film/drabina-jakubowa||Jacob's Ladder, 4K restoration.
+2026-12-13|18:30|Bakhmaro|Kino Muranów|https://kinomuranow.pl/film/bakhmaro||Watch Docs documentary (Salomé Jashi).
+2026-12-13|20:00|Jabłko Adama|Kino Muranów|https://kinomuranow.pl/film/jablko-adama||Watch Docs documentary.
+2026-12-14|20:00|DKF Najgorsze Filmy Świata: Święty Mikołaj i lodowy królik|Kino Muranów|https://kinomuranow.pl/film/swiety-mikolaj-i-lodowy-krolik||Worst-films-ever club screening.
+2026-12-14|20:30|Nad rzeką, której nie ma|Kino Muranów|https://kinomuranow.pl/film/nad-rzeka-ktorej-nie-ma||Polish auteur cinema.
+2026-12-16|18:00|Kaszpirowski + spotkanie po seansie|Kino Muranów|https://kinomuranow.pl/film/kaszpirowski-spotkanie-po-seansie||Documentary + post-screening meeting.
+2026-12-16|20:30|Nagi lunch + wstęp Sebastiana Smolińskiego|Kino Muranów|https://kinomuranow.pl/film/nagi-lunch-wstep-sebastiana-smolinskiego||Cronenberg's Naked Lunch with intro.
+2026-12-17|19:30|Natura miłości – pokaz przedpremierowy (Spotkania filozoficzne)|Kino Muranów|https://kinomuranow.pl/film/natura-milosci-pokaz-przedpremierowy-w-ramach-cyklu-spotkania-filozoficzne||Preview + philosophy discussion (no tickets left).
+2026-12-18|18:00|Między klatkami: „Kino Muranów” – pokaz specjalny z Romanem Gutkiem|Kino Muranów|https://kinomuranow.pl/film/miedzy-klatkami-kino-muranow-pokaz-specjalny-z-romanem-gutkiem||Special screening with Roman Gutek (Gutek Film founder).
+2026-12-19|16:00|Full Metal Jacket|Kino Muranów|https://kinomuranow.pl/film/full-metal-jacket||Kubrick, Timeless Autumn.
+2026-12-20|16:00|Giulietta i duchy|Kino Muranów|https://kinomuranow.pl/film/giulietta-i-duchy||Fellini retrospective.
+2026-12-21|20:30|Na wylot|Kino Muranów|https://kinomuranow.pl/film/na-wylot||Polish auteur cinema, English-friendly.
+2026-12-08|18:00|Idzie Nowe – Wolność (Warsaw Film School shorts)|Kino Elektronik|https://kinoelektronik.pl/wydarzenie/?id=171945|free|Student shorts from Croatia, Belarus, Kurdistan, Ukraine, Palestine + Q&A.
+2026-12-08|20:00|Pieśni lasu|Kino Elektronik|https://kinoelektronik.pl/wydarzenie/?id=167474||Vincent Munier wildlife documentary.
+2026-12-08|20:45|Dobry Chłopiec|Kino Elektronik|https://kinoelektronik.pl/wydarzenie/?id=150484||Jan Komasa drama.
+2026-12-10|18:10|Po co ludzie oswoili psy?|Kino Elektronik|https://kinoelektronik.pl/wydarzenie/?id=166905||Documentary about a dog rescue.
+2026-12-10|20:00|Primetime|Kino Elektronik|https://kinoelektronik.pl/wydarzenie/?id=171376||Crime drama.
+2026-12-12|18:15|To był zwykły przypadek|Kino Elektronik|https://kinoelektronik.pl/wydarzenie/?id=149506||Jafar Panahi, Palme d'Or.
+2026-12-14|20:00|Kura|Kino Elektronik|https://kinoelektronik.pl/wydarzenie/?id=163288||Greek arthouse fable.
+2026-12-16|20:15|Hamnet|Kino Elektronik|https://kinoelektronik.pl/wydarzenie/?id=171380||Chloé Zhao drama.
+2026-12-18|18:30|Pillion|Kino Elektronik|https://kinoelektronik.pl/wydarzenie/?id=171381||Queer arthouse romance.
+2026-12-20|18:00|Nie ma duchów w mieszkaniu na Dobrej|Kino Elektronik|https://kinoelektronik.pl/wydarzenie/?id=150490||Emi Buchwald debut.
+2026-12-09|19:00|Polska premiera: Materia ciał Judith Butler|Łoskot / Prześniona, Jasna 10|https://krytykapolityczna.pl/o-nas/spotkajmy-sie/||Butler's Bodies That Matter launch with translators.
+2026-12-08||Premiera książki „Hrabal – ostatnie lata” Przemysława Dakowicza|IR2 – Instytut Reportażu|https://ir2.info/events/premiera-ksiazki-hrabal-ostatnie-lata-przemyslawa-dakowicza/||Book launch.
+2026-12-10||Czytanie wzmacnia. Kryzys IV: „Ostatnia minuta” Tomasza Ulanowskiego|IR2 – Instytut Reportażu|https://ir2.info/events/czytanie-wzmacnia-kryzys-iv-spotkanie-dotyczace-ksiazki-ostatnia-minuta-tomasza-ulanowskiego/||Book talk on Ulanowski's climate book.
+2026-12-11||„Starsze panie są z żelaza” – wykład otwarty Anny Brzezińskiej|IR2 – Instytut Reportażu|https://ir2.info/events/starsze-panie-sa-z-zelaza-wyklad-otwarty-anny-brzezinskiej/||Open lecture on older women.
+2026-12-15||Premiera książki „Literacka mapa świata” Michała Nogasia|IR2 – Instytut Reportażu|https://ir2.info/events/premiera-ksiazki-literacka-mapa-swiata-michala-nogasia/||Book launch.
+2026-12-10|18:00|Miasto w kinie: Kino z wielkiej płyty gramofonowej|Dom Spotkań z Historią|https://dsh.waw.pl/program/miasto-w-kinie-kino-w-miescie-filmowa-podroz-przez-warszawe-i-dzieje-kina/kino-z-wielkiej-plyty-gramofonowej/||Talk on film, vinyl and Warsaw.
+2026-12-11|18:00|Pasja, pot i łzy: o pracy w mediach|Dom Spotkań z Historią|https://dsh.waw.pl/program/nauka-objasnia-swiat-cykl-spotkan-z-fundacja-na-rzecz-nauki-polskiej/pasja-pot-i-lzy-o-pracy-w-mediach/||Talk on low pay and burnout in media work.
+2026-12-12|16:00|Warszawskie mozaiki – wykład|Dom Spotkań z Historią|https://dsh.waw.pl/program/warszawskie-mozaiki-wyklad/||Lecture on Warsaw mosaics and sgraffiti.
+2026-12-12|18:00|Maria Skłodowska-Curie. Doświadczenie|Teatr Powszechny|https://dsh.waw.pl/program/maria-sklodowska-curie-doswiadczenie-2/dsh-on-tour-maria-sklodowska-curie-doswiadczenie-teatr-powszechny/||Monodrama, Agnieszka Przepiórska.
+2026-12-13|13:00|Lata 80. patrzą na nas: pokaz filmu „Zielnik wojenny”|Dom Spotkań z Historią|https://dsh.waw.pl/program/lata-80-patrza-na-nas/pokaz-filmu-zielnik-wojenny/||Film screening.
+2026-12-13|14:30|Meluzyny z wielkiej płyty – oprowadzanie kuratorskie|Dom Spotkań z Historią|https://dsh.waw.pl/program/meluzyny-z-wielkiej-plyty/oprowadzanie-kuratorskie/|free|Curator tour, 1980s fashion and music.
+2026-12-13|16:00|DSH Film: Śniłem tylko przyszłość – Wajda i ludzie kultury wobec stanu wojennego|Kino Tęcza|https://dsh.waw.pl/program/dsh-film-snilem-tylko-przyszlosc-rez-joanna-rozen-wojciechowska-54-min-2026-pokaz-filmu-i-rozmowa/||Documentary + talk on artists under martial law, 45th anniversary.
+2026-12-16|18:00|Opowieści z Kresów: historia Elżbiety Róży Czackiej|Dom Spotkań z Historią|https://dsh.waw.pl/program/kresowa-warszawa/opowiesci-z-kresow-z-kresow-na-zielna-i-do-lasek-historia-elzbiety-rozy-czackiej/||History talk.
+2026-12-18|18:00|Kresowiana: Lwowski Kabaret „Czwarta Rano”|DSH Zielna|https://dsh.waw.pl/program/kresowa-warszawa/kresowiana-wroci-ten-czas-lwowski-kabaret-artystyczny-czwarta-rano-w-piosence-i-anegdocie-kabaret/||Lviv cabaret songs.
+2026-12-19|16:00|Wieczór świąteczny w Szkole Rawieńskiego|DSH Zielna|https://dsh.waw.pl/program/wieczor-swiateczny-w-szkole-rawienskiego/||Belarusian art school Christmas evening.
+2026-12-09|17:00|Nieprzetartym szlakiem: Antonina Leśniewska i przebojowe farmaceutki|Muzeum Farmacji|https://muzeumfarmacji.muzeumwarszawy.pl/wydarzenia/nieprzetartym-szlakiem-farmacja-pod-regalami/||Lecture on pioneering women pharmacists.
+2026-12-10|18:00|Macierzyństwo i praktyki fotograficzne – spotkanie i rozmowa|Kino Syrena (Muzeum Warszawy)|https://muzeumwarszawy.pl/wydarzenia/macierzynstwo-i-praktyki-fotograficzne/||Talk on motherhood and photography.
+2026-12-10|18:00|Spotkanie z Błażejem Brzostkiem|Muzeum Warszawskiej Pragi|https://muzeumpragi.pl/wydarzenia/spotkanie-z-blazejem-brzostkiem-migawki-inspiracje/||Meeting with historian Błażej Brzostek.
+2026-12-10|17:00|Oprowadzanie kuratorskie z Piotrem Kubkowskim|Muzeum Woli|https://muzeumwoli.muzeumwarszawy.pl/wydarzenia/oprowadzanie-kuratorskie-z-piotrem-kubkowskim-2/||Curator tour.
+2026-12-12|11:30|Po warszawsku, czyli jak? Spotkanie z gwarą warszawską|Muzeum Warszawy|https://muzeumwarszawy.pl/wydarzenia/spotkanie-z-gwara-warszawska/||Meeting on Warsaw dialect.
+2026-12-13|16:00|Wieloznaczna: oprowadzanie w rocznicę stanu wojennego|Muzeum Warszawy|https://muzeumwarszawy.pl/wydarzenia/wieloznaczna-oprowadzanie-13-12/||Tour on martial-law anniversary.
+2026-12-13|16:00|Praga – kulinarne zaplecze miasta. Oprowadzanie z Anną Bloch|Muzeum Warszawskiej Pragi|https://muzeumpragi.pl/wydarzenia/praga-kulinarne-zaplecze-miasta-oprowadzanie/||Food-history tour.
+2026-12-17|17:00|Oprowadzanie autorskie z Filipem Springerem|Muzeum Woli|https://muzeumwoli.muzeumwarszawy.pl/wydarzenia/oprowadzanie-autorskie-z-filipem-springerem/||Tour with reporter Filip Springer.
+2026-12-17|18:00|Korzenie warszawskości. Z czego wyrasta kultura Warszawy?|Muzeum Warszawy|https://muzeumwarszawy.pl/wydarzenia/wieloznaczna-korzenie-warszawskosci/||Debate on roots of Warsaw culture.
+2026-12-12|12:00|Obrazy malowane światłem – warsztaty cyjanotypii|Muzeum Farmacji|https://muzeumfarmacji.muzeumwarszawy.pl/wydarzenia/warsztaty-cyjanotypii/||Cyanotype workshop.
+2026-12-12|15:30|Szkicownik warszawski – warsztaty rysunku|Muzeum Warszawy|https://muzeumwarszawy.pl/wydarzenia/szkicownik-warszawski-warsztaty-rysunku-19/||Drawing workshop.
+2026-12-07||10 lat W Kratkę – wystawa i premiera 10. numeru pisma|Komuna Warszawa|https://komuna.warszawa.pl/wydarzenia/10-lat-w-kratke/|free|Exhibition and launch of issue 10 of W Kratkę magazine (to 14 Dec).
+2026-12-11|19:00|Hashtag Ensemble: Julia Wolfe „Steel Hammer” / Rafał Ryterski „Icarus/Skyking”|Komuna Warszawa|https://komuna.warszawa.pl/wydarzenia/hashtag-ensemble-julia-wolfe-steel-hammer-rafal-ryterski-icarus-skyking/||Contemporary music ensemble, Julia Wolfe's Steel Hammer.
+2026-12-14|18:00|Taśma (gościnnie)|Komuna Warszawa|https://kultura.um.warszawa.pl/-/tasma-goscinnie-w-komunie-warszawa||Guest play (Belber), 14-15 Dec.
+2026-12-16||Kwartał Historia / Kwartał Przyszłość – premiera książki|Komuna Warszawa|https://komuna.warszawa.pl/wydarzenia/kwartal-historia-kwartal-przyszlosc/||Book launch on the Emilii Plater 29-31 block.
+2026-12-19|20:00|Siekiera 1107 (Głucha Orkiestra Perkusyjna)|Komuna Warszawa|https://komuna.warszawa.pl/wydarzenia/siekiera-1107/||Deaf percussion orchestra plays Siekiera; also 19 Dec 18:00, 20 Dec 16:00/18:00.
+2026-12-31|22:00|Antysylwester’26|Komuna Warszawa|https://komuna.warszawa.pl/wydarzenia/antysylwester26/||NYE benefit party for Radio Kapitał.
+2026-12-07|18:00|Czytelnia POLIN: Adam, syn Ozjasza|Muzeum POLIN|https://kultura.um.warszawa.pl/-/czytelnia-polin-michnik||Talk with Adam Michnik and Jarosław Kurski.
+2026-12-07|19:00|Oriana Fallaci. Fakty i mity|Big Book Cafe MDM|https://kultura.um.warszawa.pl/-/oriana-fallaci-fakty-i-mity-spotkanie|free|Remigiusz Grzela on Oriana Fallaci.
+2026-12-07|19:00|Osobiście – Katarzyna Żak|Prom Kultury Saska Kępa|https://kultura.um.warszawa.pl/-/katarzyna-zak-w-promie-kultury||Song concert.
+2026-12-07|19:00|ADHD i inne cudowne zjawiska|Faktyczny Dom Kultury|https://kultura.um.warszawa.pl/-/adhd-i-inne-cudowne-zjawiska-2||Joanna Szczepkowska's lecture-performance.
+2026-12-07|19:00|Nokturn śródziemnomorski – spotkanie autorskie|Nowy Teatr|https://kultura.um.warszawa.pl/-/nowa-ksiaka-nokturn||Author meeting, Marek Zagańczyk.
+2026-12-08|18:00|100 lat warszawskim neonom!|Muzeum Sztuki Nowoczesnej|https://artmuseum.pl/wydarzenia/100-lat-warszawskim-neonom||Talk on a century of Warsaw neon.
+2026-12-08|19:00|Studio idei: Krótki lont – debata|Big Book Cafe MDM|https://kultura.um.warszawa.pl/-/big-book-cafe-mdm-krotki-lont-debata|free|Debate on anger and social trust.
+2026-12-09|18:00|Czytelnia POLIN: Zwyczajne życie. Podróże Toni Lechtman|Muzeum POLIN|https://kultura.um.warszawa.pl/-/czytelnia-polin-zwyczajne-zycie-podroze-toni-lechtman||Talk with historian Anna Müller.
+2026-12-09|19:00|Gorący tytuł: Agnieszka Drotkiewicz „Rekonstrukcja”|Big Book Cafe Dąbrowskiego|https://kultura.um.warszawa.pl/-/goracy-tytul-rekonstrukcja-polowa-twarzy-tonie-w-mroku|free|Book talk moderated by Michał Nogaś.
+2026-12-10|18:00|Obserwatorium idei: Dr Serge Tisseron|SGH|https://kultura.um.warszawa.pl/-/cmjp2-obserwatorium-idei-serge-tisseron||Masterclass on AI, emotion and human bonds; registration.
+2026-12-11|19:00|Skóra po dziadku – premiera|Teatr Żydowski|https://kultura.um.warszawa.pl/-/skora-po-dziadku-premiera-teatr-zydowski||Premiere, Mateusz Pakuła text, dir. Łazarkiewicz.
+2026-12-11|19:00|Grupa Performatywna Chłopaki i Dziewczyny – spektakl|Służewski Dom Kultury|https://kultura.um.warszawa.pl/-/grupa-performatywna-chlopaki-dziewczyny-spektakl||Community performance.
+2026-12-11|19:00|Kat – premiera|Teatr Druga Strefa|https://kultura.um.warszawa.pl/-/teatr-druga-strefa-kat-premiera||Black comedy premiere.
+2026-12-11|19:00|Orgazmy i upiory. Duchowa historia polskiego libido – premiera|Teatr Rampa|https://kultura.um.warszawa.pl/-/rampa-premiera-orgazmy||Comedy about Michalina Wisłocka.
+2026-12-16|18:00|Czytelnia POLIN: Autografie polsko-żydowskie|Muzeum POLIN|https://kultura.um.warszawa.pl/-/czytelnia-polin-autografie-polsko-zydowskie||Talk with Prof. Marcin Wołek.
+2026-12-17|19:00|Wilanów. Galeria smaków – spotkanie autorskie|Nowy Teatr|https://kultura.um.warszawa.pl/-/wilanow-galeria-smakow-spotkanie-autorskie||Culinary history book talk.
+2026-12-07||Prezentacja raportu „Być rodzicem na UW”|Uniwersytet Warszawski|https://www.uw.edu.pl/events/event/prezentacja-raportu-byc-rodzicem-na-uw/||Report presentation.
+2026-12-08||Geograficzne spotkania na Krakowskim|Uniwersytet Warszawski|https://www.uw.edu.pl/events/event/geograficzne-spotkania-na-krakowskim-12/||Geography seminar.
+2026-12-08||Seminarium Obserwatorium Astronomicznego UW|Uniwersytet Warszawski|https://www.uw.edu.pl/events/event/seminarium-obserwatorium-astronomicznego-47/||Astronomy seminar.
+2026-12-10||Seminarium EUROREG|Uniwersytet Warszawski|https://www.uw.edu.pl/events/event/seminarium-euroreg-75/||Regional studies seminar.
+2026-12-10||Seminarium z cyklu Heurystyki|Uniwersytet Warszawski|https://www.uw.edu.pl/events/event/seminarium-z-cyklu-heurystyki-2/||Seminar.
+2026-12-15||Seminarium Obserwatorium Astronomicznego UW|Uniwersytet Warszawski|https://www.uw.edu.pl/events/event/seminarium-obserwatorium-astronomicznego-48/||Astronomy seminar.
+2026-12-07|17:30|Sekrety i kłamstwa|CSW Zamek Ujazdowski|https://u-jazdowski.pl/kino/repertuar/sekrety-i-klamstwa||Mike Leigh 1996.
+2026-12-07|18:00|Medytacja aktywnej nadziei|CSW Zamek Ujazdowski|https://u-jazdowski.pl/program/wystawy/oratorium-na-konstytucje-ziemi/medytacja-aktywnej-nadziei||Climate-hope meditation, Earth Constitution oratorio programme.
+2026-12-07|20:15|Odwilż|CSW Zamek Ujazdowski|https://u-jazdowski.pl/kino/repertuar/odwilz||Manuela Martelli film.
+2026-12-14|19:00|Banda Ujazdowska – Spotkania z teorią|CSW Zamek Ujazdowski|https://u-jazdowski.pl/edukacja/banda-ujazdowska-574610960/banda-ujazdowska-895607416||Online theory lecture.
+2026-12-14|19:45|Budapeszt 1957|CSW Zamek Ujazdowski|https://u-jazdowski.pl/kino/repertuar/budapeszt-1957||László Nemes film.
+2026-12-21|19:15|Drakula (Radu Jude)|CSW Zamek Ujazdowski|https://u-jazdowski.pl/kino/repertuar/drakula||Radu Jude's 2025 Dracula.
+2026-12-08|21:00|Salomé Jashi. Krótkie filmy o Gruzji|Muzeum Sztuki Nowoczesnej|https://artmuseum.pl/kino/salome-jashi-krotkie-filmy-o-gruzji||Short films by Salomé Jashi.
+2026-12-09|18:00|Afrykańskie maski w polskich domach|Muzeum Sztuki Nowoczesnej|https://artmuseum.pl/wydarzenia/afrykanskie-maski-w-polskich-domach||Decolonial discussion on African masks in Polish homes.
+2026-12-10|18:00|Książka w Muzeum: Soft spot – Michalina Kacperak|Muzeum Sztuki Nowoczesnej|https://artmuseum.pl/wydarzenia/ksiazka-w-muzeum-soft-spot-spotkanie-z-michalina-kacperak||Author meeting.
+2026-12-10|21:00|Machina nadzoru|Muzeum Sztuki Nowoczesnej|https://artmuseum.pl/kino/machina-nadzoru||Film on surveillance.
+2026-12-11|18:00|Dyskusja o wystawie „Adam Kozicki. Wojna wszystkich ze wszystkimi”|Muzeum Sztuki Nowoczesnej|https://artmuseum.pl/wydarzenia/dyskusja-o-wystawie-adam-kozicki-wojna-wszystkich-ze-wszystkimi||Exhibition discussion.
+2026-12-11|21:15|Zabić Annę|Muzeum Sztuki Nowoczesnej|https://artmuseum.pl/kino/zabic-anne||Film screening.
+2026-12-12|15:00|Narzędzia wojny. Filozofia wobec wojen XXI wieku – wykład Magdaleny M. Baran|Muzeum Sztuki Nowoczesnej|https://artmuseum.pl/wydarzenia/narzedzia-wojny-filozofia-wobec-wojen-xxi-wieku-wyklad-magdaleny-m-baran||Philosophy lecture on 21st-century war.
+2026-12-12|21:00|TAKKUUK. Film o lodzie i pamięci|Muzeum Sztuki Nowoczesnej|https://artmuseum.pl/kino/takkuuk-film-o-lodzie-i-pamieci||Film about ice and memory.
+2026-12-13|16:00|Eros na barykadach: surrealizm, lata 60. i markiz de Sade – wykład Alyce Mahon|Muzeum Sztuki Nowoczesnej|https://artmuseum.pl/wydarzenia/eros-na-barykadach-surrealizm-lata-60-i-markiz-de-sade-wyklad-alyce-mahon||Lecture by Alyce Mahon.
+2026-12-13|20:00|Nasz ruch|Muzeum Sztuki Nowoczesnej|https://artmuseum.pl/kino/nasz-ruch||Film screening.
+2026-12-11|17:00|Muzeum na wieczór #12 – edycja świąteczna|Muzeum Narodowe w Warszawie|https://mnw.pl/wydarzenia/muzeum-na-wieczor/12-edycja-swiateczna||Evening with music, art talks and activities.
+2026-12-12|14:30|Ulepieni z jednej gliny? Warsztaty ceramiczne|Muzeum Narodowe w Warszawie|https://mnw.pl/wydarzenia/warsztaty/ulepieni-z-jednej-gliny-warsztaty-ceramiczne-z-oliwerem-okreglickim-2||Ceramics workshop for adults.
+2026-12-12|17:00|Najgorsi detektywi i Wędrowcy – gra terenowa z LARP|Muzeum Narodowe w Warszawie|https://mnw.pl/wydarzenia/dawni-mistrzowie-wspolczesni-widzowie-dr-grazyna-bastek-wloskie-weduty-i-kaprysy-xvii-xvii-en/najgorsi-detektywi-i-wedrowcy-gra-terenowa-z-elementami-improwizacji-i-larp-2||Improv/LARP game in the museum.
+2026-12-16|16:30|Moda na zwierzęta. Etyczne aspekty odzwierzęcości w przemyśle odzieżowym|Muzeum Narodowe w Warszawie|https://mnw.pl/wydarzenia/oprowadzanie/moda-na-zwierzeta-etyczne-aspekty-odzwierzecosci-w-przemysle-odziezowym-2||Discussion on animal ethics in fashion.
+2026-12-15|18:00|Sztuka średniowieczna w Polsce|Muzeum Narodowe w Warszawie|https://mnw.pl/wydarzenia/kurs-historii-sztuki-od-piramid-do-abstrakcji/kurs-historii-sztuki-od-piramid-do-street-artu/sztuka-sredniowieczna-w-polsce-5||Art-history course lecture.
+2026-12-12|19:00|9LIVES|Niebo|https://klubniebo.pl/9lives/||Concert.
+2026-12-13|19:00|Frank Leen|Niebo|https://klubniebo.pl/frank-leen/||Concert.
+2026-12-12|23:00|Dziewczyny Chcą Się Bawić|Niebo|https://klubniebo.pl/dziewczyny-chca-sie-bawic-lista-fb-ig/||Party.
+2026-12-18|23:00|Oldschool vs. Newschool|Niebo|https://klubniebo.pl/oldschool-vs-newschool-lista-fb-ig/||Party.
+2026-12-19|23:00|Słodkie lata 90.|Niebo|https://klubniebo.pl/slodkie-lata-90-lista-fb-ig/||90s party.
+2026-12-31|22:00|Sylwester w Niebie|Niebo|https://klubniebo.pl/sylwester-w-niebie/||NYE party.
+2027-01-23|19:00|Katarsis|Niebo|https://klubniebo.pl/katarsis/||Concert.
+2027-01-26|19:00|Wozz Lozowski|Niebo|https://klubniebo.pl/wozz-lozowski/||Concert.
+2027-01-27|18:00|Sarsa|Niebo|https://klubniebo.pl/sarsa/||Pop concert.
+2027-01-31|19:00|Giles Corey|Niebo|https://klubniebo.pl/giles-corey-2/||Concert.
+2026-12-07||Tonic Walter|Hydrozagadka|https://www.klubhydrozagadka.com/events/tonic-walter/||Concert.
+2026-12-09||maks.tachasiuk|Hydrozagadka|https://www.klubhydrozagadka.com/events/maks-tachasiuk/||Concert.
+2026-12-10||27.fuckdemons|Hydrozagadka|https://www.klubhydrozagadka.com/events/27-fuckdemons/||Rap concert.
+2026-12-11||Sarius|Hydrozagadka|https://www.klubhydrozagadka.com/events/sarius/||Rap concert.
+2026-12-11|23:00|ARK: MYD|Hydrozagadka|https://www.ebilet.pl/muzyka/elektro-techno/myd|from 95.90 zł|Ed Banger electronic DJ.
+2026-12-13||Mentor, Miguel & Living Dead, Wolfpack Heading Nowhere|Hydrozagadka|https://www.klubhydrozagadka.com/events/mentor-miguel-living-dead-wolfpack-heading-nowhere/||Punk/hardcore concert.
+2026-12-16||5-lecie Vocalis – Zimowy Koncert Vocalis|Hydrozagadka|https://www.klubhydrozagadka.com/events/5-lecie-vocalis-laboratorium-glosu-zimowy-koncert-vocalis/||Vocal school concert.
+2026-12-18||Maustetytöt – European Tour|Hydrozagadka|https://www.klubhydrozagadka.com/events/maustetytot-european-tour/||Finnish indie-pop duo.
+2026-12-19||Po prostu Kajtek – Ostatni Mohikanin Tour|Hydrozagadka|https://www.klubhydrozagadka.com/events/po-prostu-kajtek-ostatni-mohikanin-tour/||Concert.
+2026-12-20||Panzerfaust|Hydrozagadka|https://www.klubhydrozagadka.com/events/panzerfaust/||Black metal.
+2027-01-14||J.Bernardt|Hydrozagadka|https://www.klubhydrozagadka.com/events/j-bernardt/||Belgian indie/electronic.
+2027-01-15||Szaran „Kły” tour|Hydrozagadka|https://www.klubhydrozagadka.com/events/szaran-kly-tour/||Concert.
+2027-01-21||da Googie (MBV) + Cara Tivey|Hydrozagadka|https://www.klubhydrozagadka.com/events/da-googie-mbv-cara-tivey/||Debbie Googe of My Bloody Valentine + Cara Tivey.
+2027-01-22||Dziwna Wiosna|Hydrozagadka|https://www.klubhydrozagadka.com/events/dziwna-wiosna/||Indie concert.
+2027-01-23||All the Smoke Inside / Punched Orange|Hydrozagadka|https://www.klubhydrozagadka.com/events/all-the-smoke-inside-punched-orange/||Concert.
+2027-01-24||Karolina Czarnecka – Potupaja|Hydrozagadka|https://www.klubhydrozagadka.com/events/karolina-czarnecka-potupaja/||Concert.
+2027-01-30||Gilla Band|Hydrozagadka|https://www.klubhydrozagadka.com/events/gilla-band/||Irish noise-rock.
+2026-12-12|23:00|J1 – Weeeirdos x Paxxx (Lolsnake, Phase Fatale, Pawel)|Jasna 1|https://jasna1.com/event/j1-weeeirdos-x-paxxx/||Techno club night.
+2026-12-18|23:00|J1 – Human Dynamics x Switch (Fadi Mohem, Marcal)|Jasna 1|https://jasna1.com/event/j1-human-dynamics-x-switch/||Techno club night.
+2026-12-19|23:00|J1 – Héctor Oaks, Magdalena May, Matrix3K|Jasna 1|https://jasna1.com/event/j1-17/||Techno club night.
+2026-12-24|23:00|J1 – Pasterka|Jasna 1|https://jasna1.com/event/j1-pasterka-2/||Christmas Eve club night.
+2026-12-31|23:00|Jasna 1 NYE|Jasna 1|https://jasna1.com/event/jasna-1-nye-2/||NYE club night.
+2027-01-08|23:00|J1 – Emaho! presents|Jasna 1|https://jasna1.com/event/j1-emaho-presents/||Club night.
+2026-12-09|19:00|The Ocean|Klub Proxima|https://klubproxima.pl/2026/06/the-ocean/||Post-metal concert.
+2026-12-11|21:00|600V w Hybrydach|Hybrydy|https://hybrydy.pl/2026/11/600v-w-hybrydach/||Concert.
+2026-12-11|22:00|ATZ Sound Impreza|Klub Proxima|https://klubproxima.pl/2026/10/atz-sound-impreza/||Drum and bass party.
+2026-12-12|18:00|Dayseeker|Klub Proxima|https://klubproxima.pl/2026/03/dayseeker/||Post-hardcore concert.
+2026-12-12|22:00|Hard Zone|Hybrydy|https://hybrydy.pl/2026/11/hard-zone-22/||Hard dance party.
+2026-12-14|19:00|String Connection tribute to Janusz Skowron|Hybrydy|https://hybrydy.pl/2026/11/string-connection-tribute-to-janusz-skowron/|from 120 zł|Polish jazz-rock legends' tribute.
+2026-12-15|20:00|Sławek Uniatowski – Magic Christmas Jazz Night|Palladium|https://palladium.pl/2026/06/slawek-uniatowski-magic-christmas-jazz-night/||Christmas crooner show.
+2026-12-16|19:00|Marcin Patrzałek|Palladium|https://palladium.pl/2026/03/marcin-patrzalek/||Percussive guitar.
+2026-12-17|19:00|Týr + Twilight Force|Klub Proxima|https://klubproxima.pl/2026/06/tyr-twilight-force/||Folk/power metal.
+2026-12-18||Bonus RPK – Głos Ulicy Tour|Klub Proxima|https://klubproxima.pl/2026/12/bonus-rpk-glos-ulicy-tour-2026/||Rap.
+2026-12-18|19:00|Spirit of Smokie|Hybrydy|https://hybrydy.pl/2026/11/spirit-of-smokie/||Tribute band.
+2026-12-19|19:30|Newbeat – Break the Sound|Klub Proxima|https://klubproxima.pl/2026/09/newbeat-break-the-sound/||K-pop.
+2026-12-20|12:00|Balet Dziadek do orzechów|Palladium|https://palladium.pl/2026/02/balet-dziadek-do-orzechow-familijny-spektakl-baletowy-10/||Family ballet.
+2026-12-29|19:00|Świąteczny koncert największych włoskich przebojów|Palladium|https://palladium.pl/2026/11/swiateczny-koncert-najwiekszych-wloskich-przebojow/||Italian hits.
+2026-12-31|22:00|Piotr Bałtroczyk Stand-up – sylwester|Palladium|https://palladium.pl/2026/08/piotr-baltroczyk-stand-up-wystep-sylwestrowy/||Stand-up.
+2027-01-06|19:00|Kolędy Pospieszalskich|Palladium|https://palladium.pl/2026/10/koledy-pospieszalskich-3/||Carols concert.
+2027-01-16|19:00|Terrestrial Hospice|Klub Proxima|https://klubproxima.pl/2026/10/terrestrial-hospice/||Black metal.
+2027-01-16|20:00|Włodi – III dekady z dymem|Palladium|https://palladium.pl/2026/11/wlodi-iii-dekady-z-dymem/||Hip-hop.
+2027-01-23|19:30|NTX – X:Connect 2027 Europe Tour|Hybrydy|https://hybrydy.pl/2026/10/ntx-xconnect-2027-europe-tour/||K-pop.
+2027-01-26|18:00|Comeback Kid|Klub Proxima|https://klubproxima.pl/2026/08/comeback-kid/||Hardcore punk.
+2027-01-26|18:00|Wojciech Cejrowski Stand-up|Palladium|https://palladium.pl/2026/11/wojciech-cejrowski-stand-up-nie-chcecie-tam-byc-2/||Stand-up.
+2027-01-30|19:00|Nouvelle Vague „A date with Depeche Mode”|Klub Proxima|https://klubproxima.pl/2026/07/nouvelle-vague-a-date-with-depeche-mode/||Bossa-nova covers.
+2027-01-30|19:00|She Wants Revenge|Palladium|https://palladium.pl/2026/10/she-wants-revenge-2/||Darkwave.
+2026-12-07||Kasia Lins – Obywatelka K.L.|Klub Stodoła|https://www.stodola.pl/koncerty/kasia-lins-obywatelka-k-l-137057.html||Art-pop concert.
+2026-12-08||Liveurope Night 2026|Klub Stodoła|https://www.stodola.pl/koncerty/liveurope-night-2026-137170.html||European emerging-artists showcase.
+2026-12-11||Myslovitz|Klub Stodoła|https://www.stodola.pl/koncerty/myslovitz-137008.html||Rock.
+2026-12-12||JWP 30 bday|Klub Stodoła|https://www.stodola.pl/koncerty/jwp-30-bday-137124.html||Rap crew anniversary.
+2026-12-13||Nosowska – Nosowska.XXX|Klub Stodoła|https://www.stodola.pl/koncerty/nosowska-nosowska-xxx-137085.html||Katarzyna Nosowska concert.
+2026-12-14||Obywatele Republiki|Klub Stodoła|https://www.stodola.pl/koncerty/obywatele-republiki-rogucki-pietrucha-biolik-wiraszko-137114.html||Republika tribute.
+2026-12-15||Rogucki & Normalni Ludzie – Transmutacje|Klub Stodoła|https://www.stodola.pl/koncerty/rogucki-normalni-ludzie-transmutacje-137112.html||Rock.
+2026-12-16||Małgorzata Ostrowska|Klub Stodoła|https://www.stodola.pl/koncerty/malgorzata-ostrowska-136997.html||Rock veteran.
+2026-12-17||Maryla Rodowicz|Klub Stodoła|https://www.stodola.pl/koncerty/maryla-rodowicz-137023.html||Pop veteran.
+2026-12-19||Fuck Off Festival|Klub Stodoła|https://www.stodola.pl/koncerty/fuck-off-festival-137041.html||Festival.
+2026-12-20||Giełda płytowa + giełda fotograficzna|Klub Stodoła|https://www.stodola.pl/koncerty/gielda-plytowa-gielda-fotograficzna-137220.html||Record and photo fair.
+2026-12-21||Masz Minutę|Klub Stodoła|https://www.stodola.pl/koncerty/masz-minute-137129.html||Event.
+2027-01-16||De Mono – 40-lecie|Klub Stodoła|https://www.stodola.pl/koncerty/de-mono-40-lecie-zespolu-137172.html||Pop-rock.
+2027-01-30||Black Veil Brides|Klub Stodoła|https://www.stodola.pl/koncerty/black-veil-brides-137110.html||Metal.
+2027-01-31||Isaiah Rashad|Klub Stodoła|https://www.stodola.pl/koncerty/isaiah-rashad-137138.html||US rap.
+2026-12-13|17:30|Adam Makowicz – Wieczór Wigilijny|Hotel Boss (Wawer)|https://www.ebilet.pl/muzyka/jazz-blues/adam-makowicz|from 107.90 zł|Jazz pianist, Wawer Music Festival.
+2026-12-20|19:00|Glenn Miller Orchestra|Filharmonia Narodowa|https://www.ebilet.pl/muzyka/jazz-blues/glenn-miller-orchestra||Swing big band (sold out).
+2026-12-18|20:00|Safri Duo|Progresja|https://www.ebilet.pl/muzyka/elektro-techno/safri-duo|from 149 zł|Dance.
